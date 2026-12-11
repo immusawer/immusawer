@@ -1,71 +1,88 @@
-<!-- ========================================================== -->
-<!--             ABDUL MUSAWER DINZAD  ·  GITHUB              -->
-<!-- ========================================================== -->
-
 <h1 align="center">Hi, I'm Abdul Musawer Dinzad 👋</h1>
 <p align="center">
-  <b>Full-Stack Engineer</b> · Building scalable web experiences with clean, elegant code.
+  <b>Full-Stack Software Developer</b> · NestJS · .NET Core · Spring Boot · PostgreSQL
+</p>
+<p align="center">
+  Building database-driven web & mobile systems for logistics, healthcare, media and non-profits.
 </p>
 
 <p align="center">
   <a href="https://musawerdev.com/"><img src="https://img.shields.io/badge/Portfolio-FF6B6B?style=flat-square&labelColor=0D1117" /></a>
-  <a href="mailto:Dinzad.Musawer@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" /></a>
+  <a href="mailto:dinzad.musawer@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" /></a>
   <a href="https://github.com/immusawer"><img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" /></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117" /></a>
 </p>
 
 ---
 
 ## 👨‍💻 &nbsp; About Me
 
-I'm a Full-Stack Web Developer from **Kabul, Afghanistan** — CS graduate from **Kabul University**.
+Full-stack software developer with **3 years of experience** building web and mobile applications, REST APIs and database-driven systems. Computer Science graduate of **Kabul University**.
 
-I love turning complex problems into clean, maintainable software. My focus is on building fast, reliable platforms with modern tools and a strong respect for clean architecture.
+I've built a **Hospital Management Information System** and a **QuickBooks-style financial platform** from scratch, and I'm strongest where backend meets data: **PostgreSQL schema design, indexing and query optimisation**, paired with clean, maintainable APIs.
 
 ```txt
-🟢  Status      Available for projects & collaborations
-📍  Based in    Kabul, Afghanistan
-🎓  Degree      CS · Kabul University
-💼  Currently   Full-Stack Developer @ PGL (2025 → Present)
-🧠  Learning    Microservices · Kubernetes · AWS
-⚡  Focus       Next.js · NestJS · Laravel · .NET · Clean Architecture
+📍  Based in     Kabul, Afghanistan
+💼  Currently    Full-Stack Software Developer @ YRMPT (May 2026 → Present)
+🎓  Education    B.Sc. Computer Science · Kabul University (2024)
+🧠  Learning     Angular (digital banking) · Microservices · Kubernetes · AWS
+🗣️  Languages    Dari (native) · Pashto (fluent) · English (EF SET certified)
+🟢  Availability On-site, full-time roles
 ```
 
 ---
 
 ## 🛠️ &nbsp; Tech Stack
 
-**Frontend** &nbsp;
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,redux" height="28" />
+**Languages** &nbsp;
+<img src="https://skillicons.dev/icons?i=ts,js,cs,java,php,python" height="28" />
 
 **Backend** &nbsp;
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel,dotnet,django,python,php,java" height="28" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel,dotnet,spring" height="28" />
 
-**Database** &nbsp;
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,sqlite" height="28" />
+**Frontend** &nbsp;
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,angular" height="28" />
 
-**DevOps & Tools** &nbsp;
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman,figma,vercel" height="28" />
+**Databases** &nbsp;
+<img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" height="28" />
+
+**Tools** &nbsp;
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,figma" height="28" />
+
+**Practices** &nbsp; REST API design · JWT / OAuth2 · CI/CD · Agile · OOP · SOLID · Clean Code
 
 ---
 
 ## 🗺️ &nbsp; Experience
 
-| Period | Company | Role |
+| Period | Company | Role & Highlights |
 |---|---|---|
-| **2025 — Present** | **PGL** · Peace Global Logistics | Full-Stack Web Developer |
-| **Jun 2024 — Jan 2025** | **Rupani Foundation × WFP** | Junior Full-Stack Developer |
+| **May 2026 — Present** | **YRMPT** · Yama Ramin Media Production & Technology | **Full-Stack Software Developer** — Built an HMIS (hospital management) and a QuickBooks-inspired financial system (invoicing, payments, ledgers) from the ground up; own the full delivery cycle. |
+| **Jan 2025 — May 2026** | **PGL** · Peace Global Logistics | **Full-Stack Software Developer** — Extended the CRM's payment, invoicing and financial-reporting modules; supported the transaction system for the Dubai operation; designed PostgreSQL schemas and tuned slow queries. |
+| **Aug 2024 — Jan 2025** | **Wadan Tech** | **Full-Stack Software Developer** — Delivered client websites and CMS platforms, including their relational schemas, APIs and deployment. |
+| **Jan 2024 — Aug 2024** | **Rupani Foundation** | **Junior Full-Stack Software Developer** — Developed an HR MIS integrated with a biometric attendance system. |
 
 ---
 
-## 🚀 &nbsp; Featured Projects
+## 🚀 &nbsp; Featured Work
 
-| Project | Stack | Link |
+| Project | What it is | Stack |
 |---|---|---|
-| 💼 **Portfolio & CV** | Next.js · Tailwind · Vercel | [Live →](https://musawerdev.com/) |
-| 🌤️ **Weather Forecast** | Next.js · OpenWeather | [Live →](https://weather-app-nu-liard-83.vercel.app/) |
-| 🍽️ **Restaurant Management** | Next.js · PostgreSQL · Prisma | — |
-| 💼 **Custom Business Suites** | React · TypeScript | — |
+| 🏥 **Hospital Management Information System** | Normalised PostgreSQL schema, REST APIs and UI, built end to end | PostgreSQL · REST API |
+| 💰 **Financial Management System** | QuickBooks-style invoicing, payments and ledgers with transactional integrity | PostgreSQL · REST API |
+| 🧑‍💼 **HRMIS + Biometric Attendance** | HR system fed by biometric attendance data | APIs · Integration |
+| 💼 **[Portfolio & CV](https://musawerdev.com/)** | Personal site | Next.js · Tailwind · Vercel |
+| 🌤️ **[Weather Forecast](https://weather-app-nu-liard-83.vercel.app/)** | Live weather app | Next.js · OpenWeather |
+| 🍽️ **Restaurant Management** | Ordering and management system | Next.js · PostgreSQL · Prisma |
+
+> Client and employer systems are private, so their code isn't public.
+
+---
+
+## 🎓 &nbsp; Certifications
+
+- AI & Data Science Training (KoBo Toolbox, SPSS, ODK) — **UNDP**
+- Python for Data Science · Introduction to Python
+- English Proficiency — **EF SET**
 
 ---
 
@@ -80,17 +97,12 @@ I love turning complex problems into clean, maintainable software. My focus is o
 
 ## 📬 &nbsp; Get in Touch
 
-- 🌐 &nbsp; **Portfolio** — [musawerdev](https://musawerdev.com/)
-- ✉️ &nbsp; **Email** — Dinzad.Musawer@gmail.com
-- 📱 &nbsp; **Phone** — +93 744 021 022
-- 📍 &nbsp; **Location** — Qala e Mussa, District 10, Kabul, Afghanistan
+- 🌐 **Portfolio** — [musawerdev.com](https://musawerdev.com/)
+- ✉️ **Email** — [dinzad.musawer@gmail.com](mailto:dinzad.musawer@gmail.com)
+- 📍 **Location** — Kabul, Afghanistan
 
 ---
 
 <p align="center">
   <i>"Great software is built by great teams — but it starts with passionate individuals who care about their craft."</i>
-</p>
-
-<p align="center">
-  ⭐ &nbsp; If you found something cool, consider leaving a star — it truly makes my day!
 </p>
